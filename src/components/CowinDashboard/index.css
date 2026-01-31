@@ -1,0 +1,51 @@
+.cowin-background {
+  background-color: #161625;
+  background-size: cover;
+  min-height: 100vh;
+  padding: 20px;
+  padding-left: 100px;
+  padding-right: 80px;
+  font-family: 'Roboto';
+}
+.website-logo-container {
+  display: flex;
+  flex-direction: column;
+}
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.image {
+  height: 50px;
+}
+.dashboardHeading {
+  color: #2cc6c6;
+  font-size: 28px;
+}
+.description {
+  color: #cbd5e1;
+  font-size: 30px;
+  font-weight: 600;
+}
+.loader-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.failure-bg {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+.failure-img {
+  width: 600px;
+}
+.failure-description {
+  font-size: 34px;
+  color: #ffffff;
+  font-family: 'Bree Serif';
+}

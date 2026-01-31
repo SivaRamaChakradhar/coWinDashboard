@@ -1,0 +1,13 @@
+.byGender-bg {
+  background-color: #1c1c2b;
+  background-size: cover;
+  padding: 20px;
+  min-height: 40vh;
+  margin-top: 20px;
+}
+
+.byGender-heading {
+  color: #94a3b8;
+  font-size: 24px;
+  font-family: 'Roboto';
+}

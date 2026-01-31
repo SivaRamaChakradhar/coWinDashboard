@@ -1,0 +1,12 @@
+.coverage-bg {
+  background-color: #1c1c2b;
+  background-size: cover;
+  padding: 30px;
+  min-height: 40vh;
+}
+
+.coverage-heading {
+  color: #94a3b8;
+  font-size: 24px;
+  font-family: 'Roboto';
+}
