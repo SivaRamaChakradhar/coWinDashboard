@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/coWinDashboard/static/css/main.31286599.chunk.css",
+    "main.js": "/coWinDashboard/static/js/main.db8c9e90.chunk.js",
+    "main.js.map": "/coWinDashboard/static/js/main.db8c9e90.chunk.js.map",
+    "runtime-main.js": "/coWinDashboard/static/js/runtime-main.4bcc8c65.js",
+    "runtime-main.js.map": "/coWinDashboard/static/js/runtime-main.4bcc8c65.js.map",
+    "static/css/2.91ac4a78.chunk.css": "/coWinDashboard/static/css/2.91ac4a78.chunk.css",
+    "static/js/2.46e5c5c2.chunk.js": "/coWinDashboard/static/js/2.46e5c5c2.chunk.js",
+    "static/js/2.46e5c5c2.chunk.js.map": "/coWinDashboard/static/js/2.46e5c5c2.chunk.js.map",
+    "index.html": "/coWinDashboard/index.html",
+    "static/css/2.91ac4a78.chunk.css.map": "/coWinDashboard/static/css/2.91ac4a78.chunk.css.map",
+    "static/css/main.31286599.chunk.css.map": "/coWinDashboard/static/css/main.31286599.chunk.css.map",
+    "static/js/2.46e5c5c2.chunk.js.LICENSE.txt": "/coWinDashboard/static/js/2.46e5c5c2.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.4bcc8c65.js",
+    "static/css/2.91ac4a78.chunk.css",
+    "static/js/2.46e5c5c2.chunk.js",
+    "static/css/main.31286599.chunk.css",
+    "static/js/main.db8c9e90.chunk.js"
+  ]
+}
